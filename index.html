@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Muhammad Haris Bandukda — Islamic Banking & Finance Professional integrating AI into finance, education and entrepreneurship." />
+  <meta name="keywords" content="Islamic Banking, Shariah Advisory, AI, Prompt Engineering, Sukuk, AAOIFI, Portfolio" />
+  <meta name="author" content="Muhammad Haris Bandukda" />
+  <meta property="og:title" content="Muhammad Haris Bandukda — Islamic Finance & AI Builder" />
+  <meta property="og:description" content="Islamic Banking & Finance Professional | AI Builder | Educator | Entrepreneur" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://harisbandukda.github.io/PIAIC-PortfolioWebsite-V1/" />
+  <title>Muhammad Haris Bandukda — Islamic Banking & Finance | AI Builder</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='80' font-size='80'>M</text></svg>" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+<style>
+/* ====== RESET & BASE ====== */
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;font-size:16px;scroll-padding-top:70px}
+body{font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;color:#2d3748;background:#fff;line-height:1.7;-webkit-font-smoothing:antialiased}
+.skip-link{position:absolute;top:-100%;left:0;z-index:9999;padding:.5rem 1rem;background:#2563eb;color:#fff;font-weight:600;font-size:.9rem;text-decoration:none;transition:top .2s}
+.skip-link:focus{top:0;outline:none}
+img{max-width:100%;display:block}
+a{text-decoration:none;color:inherit}
+ul{list-style:none}
+.container{width:100%;max-width:1140px;margin:0 auto;padding:0 1.5rem}
+
+/* ====== TYPOGRAPHY ====== */
+h1,h2,h3,h4{font-family:'Playfair Display',Georgia,serif;font-weight:700;line-height:1.25;color:#1a365d}
+.section-title{font-size:2.25rem;text-align:center;margin-bottom:.75rem;position:relative;padding-bottom:1rem}
+.section-title::after{content:'';display:block;width:60px;height:3px;background:linear-gradient(90deg,#2563eb,#60a5fa);margin:.75rem auto 0;border-radius:2px}
+.section-sub{text-align:center;font-size:1.05rem;color:#4a5568;max-width:640px;margin:0 auto 2.5rem}
+
+/* ====== HEADER / NAV ====== */
+.header{position:fixed;top:0;left:0;width:100%;z-index:1000;background:rgba(26,54,93,.97);backdrop-filter:blur(8px);transition:background .3s,box-shadow .3s}
+.header.scrolled{box-shadow:0 4px 20px rgba(0,0,0,.15)}
+.navbar{display:flex;justify-content:space-between;align-items:center;max-width:1140px;margin:0 auto;padding:0 1.5rem;height:68px}
+.nav-logo{font-family:'Playfair Display',Georgia,serif;font-size:1.5rem;font-weight:700;color:#60a5fa;letter-spacing:2px}
+.nav-menu{display:flex;gap:2rem}
+.nav-link{font-size:.88rem;font-weight:500;color:rgba(255,255,255,.85);letter-spacing:.5px;transition:color .3s;position:relative}
+.nav-link::after{content:'';position:absolute;bottom:-4px;left:0;width:0;height:2px;background:#60a5fa;transition:width .3s}
+.nav-link:hover{color:#60a5fa}
+.nav-link:hover::after{width:100%}
+.nav-toggle{display:none;flex-direction:column;gap:5px;background:none;border:none;cursor:pointer;padding:4px}
+.nav-toggle span{display:block;width:26px;height:2px;background:#fff;border-radius:2px;transition:.3s}
+.nav-toggle.active span:nth-child(1){transform:rotate(45deg) translate(5px,5px)}
+.nav-toggle.active span:nth-child(2){opacity:0}
+.nav-toggle.active span:nth-child(3){transform:rotate(-45deg) translate(5px,-5px)}
+
+/* ====== BUTTONS ====== */
+.btn{display:inline-block;padding:.85rem 2.2rem;font-family:'Inter',sans-serif;font-size:.95rem;font-weight:600;text-align:center;border:none;border-radius:8px;cursor:pointer;transition:all .3s ease}
+.btn-primary{background:linear-gradient(135deg,#2563eb,#1d4ed8);color:#fff;box-shadow:0 4px 15px rgba(37,99,235,.35)}
+.btn-primary:hover{background:linear-gradient(135deg,#1d4ed8,#1e40af);box-shadow:0 6px 22px rgba(37,99,235,.5);transform:translateY(-2px)}
+.btn-outline{background:transparent;color:#2563eb;border:2px solid #2563eb}
+.btn-outline:hover{background:#2563eb;color:#fff;transform:translateY(-2px)}
+.btn-white{background:#fff;color:#1a365d;box-shadow:0 4px 15px rgba(0,0,0,.1)}
+.btn-white:hover{background:#f0f4ff;transform:translateY(-2px);box-shadow:0 6px 22px rgba(0,0,0,.15)}
+.btn-group{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap}
+
+/* ====== HERO ====== */
+.hero{position:relative;min-height:100vh;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#0f2744 0%,#1a365d 40%,#1e3a5f 70%,#0f2744 100%);padding:7rem 1.5rem 4rem;overflow:hidden}
+.hero::before{content:'';position:absolute;top:-50%;left:-50%;width:200%;height:200%;background:radial-gradient(circle at 30% 40%,rgba(37,99,235,.08) 0%,transparent 60%);animation:heroGlow 8s ease-in-out infinite alternate}
+@keyframes heroGlow{0%{transform:translate(0,0)}100%{transform:translate(-5%,-5%)}}
+.hero-grid{position:relative;display:grid;grid-template-columns:auto 1fr;gap:3rem;align-items:center;max-width:960px;margin:0 auto}
+.hero-img-box{width:180px;height:180px;border-radius:50%;background:rgba(96,165,250,.1);border:3px solid rgba(96,165,250,.3);display:flex;align-items:center;justify-content:center;overflow:hidden;flex-shrink:0;animation:fadeInUp .8s ease-out}
+.hero-img-box img{width:100%;height:100%;object-fit:cover}
+.hero-text{animation:fadeInUp .8s ease-out .2s both}
+.hero-greeting{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-size:1.1rem;color:#60a5fa;margin-bottom:.35rem}
+.hero h1{font-size:2.8rem;color:#fff;margin-bottom:.35rem;line-height:1.15}
+.hero-title{font-size:1.1rem;font-weight:500;color:#93c5fd;margin-bottom:1rem;letter-spacing:.5px}
+.hero-intro{font-size:.95rem;color:rgba(255,255,255,.75);max-width:580px;margin-bottom:1.75rem;line-height:1.7;border-left:3px solid rgba(96,165,250,.4);padding-left:1.25rem}
+
+/* ====== ANIMATIONS ====== */
+@keyframes fadeInUp{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+.reveal{opacity:0;transform:translateY(30px);transition:opacity .6s ease,transform .6s ease}
+.reveal.visible{opacity:1;transform:translateY(0)}
+
+/* ====== SECTION COMMON ====== */
+section{padding:5rem 0}
+
+/* ====== ABOUT ====== */
+.about{background:#fff}
+.about-content{max-width:800px;margin:0 auto;display:grid;gap:1.5rem}
+.about-content p{font-size:1rem;color:#4a5568;line-height:1.8}
+.about-highlight{background:linear-gradient(135deg,#eff6ff,#dbeafe);border-radius:12px;padding:1.5rem 2rem;border-left:4px solid #2563eb}
+.about-highlight p{color:#1a365d;font-weight:500;margin:0}
+
+/* ====== SKILLS ====== */
+.skills{background:#f8fafc}
+.skills-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:2rem;margin-top:1rem}
+.skill-card{background:#fff;border-radius:16px;padding:2rem;box-shadow:0 2px 12px rgba(0,0,0,.05);transition:transform .3s ease,box-shadow .3s ease;border:1px solid rgba(37,99,235,.06)}
+.skill-card:hover{transform:translateY(-6px);box-shadow:0 16px 40px rgba(37,99,235,.1)}
+.skill-card-header{display:flex;align-items:center;gap:.75rem;margin-bottom:1.25rem;padding-bottom:.75rem;border-bottom:2px solid #eff6ff}
+.skill-card-header i{font-size:1.4rem;color:#2563eb;width:44px;height:44px;display:flex;align-items:center;justify-content:center;background:#eff6ff;border-radius:12px}
+.skill-card-header h3{font-size:1.15rem;margin:0}
+.skill-tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.skill-tag{background:#f1f5f9;color:#1e293b;padding:.35rem .85rem;border-radius:20px;font-size:.82rem;font-weight:500;transition:all .3s}
+.skill-tag:hover{background:#2563eb;color:#fff}
+
+/* ====== PROJECTS ====== */
+.projects{background:#fff}
+.projects-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:2rem}
+.project-card{background:#fff;border-radius:16px;padding:2rem;box-shadow:0 2px 12px rgba(0,0,0,.05);border:1px solid rgba(37,99,235,.06);transition:transform .3s ease,box-shadow .3s ease;display:flex;flex-direction:column}
+.project-card:hover{transform:translateY(-6px);box-shadow:0 16px 40px rgba(37,99,235,.1)}
+.project-card-icon{width:52px;height:52px;background:linear-gradient(135deg,#eff6ff,#dbeafe);border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:1.3rem;color:#2563eb;margin-bottom:1.25rem}
+.project-card h3{font-size:1.2rem;margin-bottom:.5rem}
+.project-card .project-link{font-size:.85rem;color:#2563eb;font-weight:500;margin-bottom:.75rem;display:inline-block;transition:color .3s}
+.project-card .project-link:hover{color:#1d4ed8;text-decoration:underline}
+.project-card p{font-size:.92rem;color:#4a5568;line-height:1.65;flex:1}
+.project-features{margin-top:1rem;padding-top:1rem;border-top:1px solid #f1f5f9}
+.project-features h4{font-size:.9rem;font-weight:600;color:#1a365d;margin-bottom:.5rem;font-family:'Inter',sans-serif}
+.project-features ul{display:flex;flex-wrap:wrap;gap:.4rem}
+.project-features ul li{background:#f8fafc;color:#475569;padding:.25rem .7rem;border-radius:6px;font-size:.78rem;font-weight:500}
+.project-future{margin-top:.75rem;font-size:.82rem;color:#64748b;line-height:1.5}
+.project-future strong{color:#1a365d}
+
+/* ====== TIMELINE ====== */
+.timeline{background:#f8fafc}
+.timeline-track{position:relative;max-width:700px;margin:2rem auto 0;padding-left:2rem}
+.timeline-track::before{content:'';position:absolute;left:.5rem;top:0;bottom:0;width:2px;background:linear-gradient(180deg,#2563eb,#93c5fd,#2563eb)}
+.timeline-item{position:relative;padding:0 0 2rem 1.5rem;opacity:0;transform:translateX(-20px);transition:all .6s ease}
+.timeline-item.visible{opacity:1;transform:translateX(0)}
+.timeline-item:last-child{padding-bottom:0}
+.timeline-item::before{content:'';position:absolute;left:-1.65rem;top:.35rem;width:12px;height:12px;border-radius:50%;background:#2563eb;border:3px solid #dbeafe;z-index:1}
+.timeline-item h4{font-size:1rem;margin-bottom:.25rem;font-family:'Inter',sans-serif;font-weight:600}
+.timeline-item p{font-size:.88rem;color:#4a5568}
+
+/* ====== CONTACT ====== */
+.contact{background:#fff}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:start;margin-top:1rem}
+.contact-info{display:flex;flex-direction:column;gap:1.25rem}
+.contact-item{display:flex;align-items:flex-start;gap:1rem}
+.contact-item i{width:44px;height:44px;background:#eff6ff;border-radius:12px;display:flex;align-items:center;justify-content:center;color:#2563eb;font-size:1.1rem;flex-shrink:0}
+.contact-item div{}
+.contact-item div strong{display:block;font-size:.88rem;color:#1a365d;margin-bottom:.15rem}
+.contact-item div a,.contact-item div span{font-size:.92rem;color:#4a5568;transition:color .3s}
+.contact-item div a:hover{color:#2563eb}
+.contact-form{background:#f8fafc;border-radius:16px;padding:2rem;border:1px solid rgba(37,99,235,.06)}
+.form-group{margin-bottom:1.25rem}
+.form-group label{display:block;font-size:.85rem;font-weight:600;color:#1a365d;margin-bottom:.35rem}
+.form-group input,.form-group textarea{width:100%;padding:.7rem 1rem;font-family:'Inter',sans-serif;font-size:.92rem;border:1.5px solid #e2e8f0;border-radius:8px;background:#fff;transition:border-color .3s,box-shadow .3s;outline:none;color:#2d3748}
+.form-group input:focus,.form-group textarea:focus{border-color:#2563eb;box-shadow:0 0 0 3px rgba(37,99,235,.12)}
+.form-group textarea{resize:vertical;min-height:110px}
+.form-feedback{text-align:center;font-size:.9rem;font-weight:500;padding:.75rem;border-radius:8px;display:none;margin-top:1rem}
+.form-feedback.success{display:block;background:#e6ffed;color:#1a7d3a;border:1px solid #b7ebc5}
+.form-feedback.error{display:block;background:#ffeef0;color:#b33a3a;border:1px solid #f5c6cb}
+
+/* ====== FOOTER ====== */
+.footer{background:#0f2744;color:rgba(255,255,255,.8);padding:3rem 0 0}
+.footer-content{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1.5rem;padding-bottom:2rem;border-bottom:1px solid rgba(255,255,255,.08)}
+.footer-brand h4{font-size:1.2rem;color:#60a5fa;margin-bottom:.25rem}
+.footer-brand p{font-size:.85rem;color:rgba(255,255,255,.5)}
+.footer-social{display:flex;gap:.75rem}
+.footer-social a{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:50%;background:rgba(96,165,250,.12);color:#60a5fa;font-size:1.1rem;transition:all .3s}
+.footer-social a:hover{background:#2563eb;color:#fff;transform:scale(1.1)}
+.footer-bottom{text-align:center;padding:1.5rem 0;font-size:.82rem;color:rgba(255,255,255,.4)}
+
+/* ====== RESPONSIVE ====== */
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr;text-align:center;gap:1.5rem}.hero-img-box{margin:0 auto}.hero-intro{border-left:none;padding-left:0;text-align:center;margin:0 auto 1.75rem}.contact-grid{grid-template-columns:1fr}}
+@media(max-width:768px){
+  .nav-menu{position:fixed;top:68px;left:0;width:100%;flex-direction:column;background:rgba(15,39,68,.98);padding:1rem 0;gap:0;transform:translateY(-100%);opacity:0;pointer-events:none;transition:transform .35s ease,opacity .35s ease}
+  .nav-menu.active{transform:translateY(0);opacity:1;pointer-events:auto}
+  .nav-link{display:block;padding:.8rem 1.5rem;font-size:.95rem;border-bottom:1px solid rgba(255,255,255,.05)}
+  .nav-toggle{display:flex}
+  .hero h1{font-size:2rem}
+  .hero-img-box{width:140px;height:140px}
+  .section-title{font-size:1.8rem}
+  .skills-grid{grid-template-columns:1fr}
+  .projects-grid{grid-template-columns:1fr}
+  .contact-grid{grid-template-columns:1fr;gap:2rem}
+  .footer-content{flex-direction:column;text-align:center}
+}
+@media(max-width:480px){
+  section{padding:3.5rem 0}
+  .hero{padding:6rem 1rem 3rem}
+  .hero h1{font-size:1.6rem}
+  .hero-img-box{width:120px;height:120px}
+  .btn-group{flex-direction:column;align-items:center}
+  .btn{width:100%;max-width:280px}
+  .section-title{font-size:1.5rem}
+  .skill-card,.project-card,.contact-form{padding:1.5rem}
+  .timeline-track{padding-left:1.5rem}
+}
+</style>
+</head>
+<body>
+
+<a href="#hero" class="skip-link">Skip to content</a>
+
+<header class="header" id="header">
+  <nav class="navbar">
+    <a href="#hero" class="nav-logo">MHB</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="navMenu">
+      <li><a href="#hero" class="nav-link">Home</a></li>
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#skills" class="nav-link">Skills</a></li>
+      <li><a href="#projects" class="nav-link">Projects</a></li>
+      <li><a href="#timeline" class="nav-link">Timeline</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section id="hero" class="hero">
+  <div class="container">
+    <div class="hero-grid">
+      <div class="hero-img-box">
+        <img src="https://harisbandukda.github.io/PIAIC-PortfolioWebsite-V1/haris-photo.jpg" alt="Muhammad Haris Bandukda" />
+      </div>
+      <div class="hero-text">
+        <p class="hero-greeting">Assalamu Alaikum, I'm</p>
+        <h1>Muhammad Haris Bandukda</h1>
+        <p class="hero-title">Islamic Banking &amp; Finance Professional &middot; AI Builder &middot; Educator &middot; Entrepreneur</p>
+        <p class="hero-intro">I combine Islamic Finance expertise with AI-powered software development to build practical solutions that automate workflows, improve productivity and create meaningful impact across finance, education and business.</p>
+        <div class="btn-group">
+          <a href="#contact" class="btn btn-primary"><i class="fas fa-envelope"></i> Contact Me</a>
+          <a href="#" class="btn btn-white" id="downloadResume"><i class="fas fa-download"></i> Download Resume</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="about">
+  <div class="container">
+    <h2 class="section-title">About Me</h2>
+    <div class="about-content reveal">
+      <p>More than a decade of experience in Islamic Banking, Shariah Advisory, Product Development, Sukuk Structuring, Shariah Governance and AAOIFI Standards. I have worked with leading Islamic banks and financial institutions in Pakistan to design, structure, and implement Shariah-compliant financial solutions.</p>
+      <div class="about-highlight">
+        <p>Currently integrating Artificial Intelligence into finance, education and entrepreneurship through AI-assisted software development — building practical AI-powered solutions that bridge the gap between Islamic finance and modern technology.</p>
+      </div>
+      <p>My work spans Shariah advisory for Mudarabah companies, investment firms, Takaful operators, and charitable institutions. I am driven by a commitment to building an ethical, transparent, and Riba-free financial ecosystem — now amplified through the power of Artificial Intelligence.</p>
+    </div>
+  </div>
+</section>
+
+<section id="skills" class="skills">
+  <div class="container">
+    <h2 class="section-title">Skills &amp; Expertise</h2>
+    <p class="section-sub">Bringing together deep Islamic finance knowledge with modern AI-driven development</p>
+    <div class="skills-grid">
+      <div class="skill-card reveal">
+        <div class="skill-card-header">
+          <i class="fas fa-university"></i>
+          <h3>Islamic Banking &amp; Finance</h3>
+        </div>
+        <div class="skill-tags">
+          <span class="skill-tag">Islamic Banking</span>
+          <span class="skill-tag">Product Development</span>
+          <span class="skill-tag">Shariah Advisory</span>
+          <span class="skill-tag">Shariah Governance</span>
+          <span class="skill-tag">Shariah Compliance</span>
+          <span class="skill-tag">Sukuk Structuring</span>
+          <span class="skill-tag">AAOIFI Standards</span>
+          <span class="skill-tag">Islamic Banking Operations</span>
+          <span class="skill-tag">Mudarabah Companies</span>
+          <span class="skill-tag">Investment Companies</span>
+          <span class="skill-tag">Takaful Companies</span>
+          <span class="skill-tag">Charity Institutions</span>
+          <span class="skill-tag">Training &amp; Capacity Building</span>
+          <span class="skill-tag">Shariah Audit</span>
+          <span class="skill-tag">Islamic Finance Research</span>
+        </div>
+      </div>
+      <div class="skill-card reveal">
+        <div class="skill-card-header">
+          <i class="fas fa-laptop-code"></i>
+          <h3>AI &amp; Software Development</h3>
+        </div>
+        <div class="skill-tags">
+          <span class="skill-tag">Prompt Engineering</span>
+          <span class="skill-tag">HTML5</span>
+          <span class="skill-tag">CSS3</span>
+          <span class="skill-tag">JavaScript</span>
+          <span class="skill-tag">Python</span>
+          <span class="skill-tag">Git</span>
+          <span class="skill-tag">GitHub</span>
+          <span class="skill-tag">VS Code</span>
+          <span class="skill-tag">Claude Code</span>
+          <span class="skill-tag">OpenCode</span>
+          <span class="skill-tag">Google AI Studio</span>
+          <span class="skill-tag">AI Workflow Automation</span>
+          <span class="skill-tag">AI-assisted Web Development</span>
+        </div>
+      </div>
+      <div class="skill-card reveal">
+        <div class="skill-card-header">
+          <i class="fas fa-briefcase"></i>
+          <h3>Business</h3>
+        </div>
+        <div class="skill-tags">
+          <span class="skill-tag">Entrepreneurship</span>
+          <span class="skill-tag">E-commerce</span>
+          <span class="skill-tag">Project Management</span>
+          <span class="skill-tag">Business Process Automation</span>
+          <span class="skill-tag">Educational Technology</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="projects" class="projects">
+  <div class="container">
+    <h2 class="section-title">Featured Projects</h2>
+    <p class="section-sub">Real-world applications built at the intersection of Islamic values and modern technology</p>
+    <div class="projects-grid">
+      <div class="project-card reveal">
+        <div class="project-card-icon"><i class="fas fa-store"></i></div>
+        <h3>NutriNuts Website</h3>
+        <a href="https://nutrinuts.pk" target="_blank" rel="noopener noreferrer" class="project-link">nutrinuts.pk <i class="fas fa-external-link-alt"></i></a>
+        <p>Commercial AI-assisted e-commerce website built end-to-end — combining modern web development with automated workflows for a premium nuts and dried fruits brand.</p>
+      </div>
+      <div class="project-card reveal">
+        <div class="project-card-icon"><i class="fas fa-school"></i></div>
+        <h3>Bayt-ul-Ilm Digital Academy</h3>
+        <a href="https://harisbandukda.github.io/homeschool-log/" target="_blank" rel="noopener noreferrer" class="project-link">View Project <i class="fas fa-external-link-alt"></i></a>
+        <p>AI-assisted homeschooling initiative with comprehensive tracking and management tools.</p>
+        <div class="project-features">
+          <h4>Current Features</h4>
+          <ul>
+            <li>Teacher Daily Activity Log</li>
+            <li>Subject Coverage Tracking</li>
+            <li>Homework Recording</li>
+            <li>Teacher Performance Monitoring</li>
+          </ul>
+        </div>
+        <div class="project-future"><strong>Roadmap:</strong> AI Worksheets &middot; AI Monthly Tests &middot; Student Analytics &middot; Teacher Evaluation &middot; Admissions &middot; Salary Management &middot; Parent Communication</div>
+      </div>
+      <div class="project-card reveal">
+        <div class="project-card-icon"><i class="fas fa-balance-scale"></i></div>
+        <h3>AI-assisted Shariah Advisory</h3>
+        <p>Automating recurring Shariah advisory workflows using AI — streamlining fatwa research, compliance documentation, and Shariah review processes to deliver faster, more consistent advisory services.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="timeline" class="timeline">
+  <div class="container">
+    <h2 class="section-title">Professional Journey</h2>
+    <p class="section-sub">A career shaped by faith, knowledge, and a drive to innovate</p>
+    <div class="timeline-track">
+      <div class="timeline-item">
+        <h4>Islamic Education</h4>
+        <p>Foundation in Islamic studies and classical scholarship</p>
+      </div>
+      <div class="timeline-item">
+        <h4>Islamic Finance</h4>
+        <p>Deep specialization in Shariah-compliant financial systems and products</p>
+      </div>
+      <div class="timeline-item">
+        <h4>Islamic Banking</h4>
+        <p>Over a decade of hands-on experience in Islamic banking and product development</p>
+      </div>
+      <div class="timeline-item">
+        <h4>Shariah Advisory</h4>
+        <p>Board member and consultant providing Shariah advisory to multiple financial institutions</p>
+      </div>
+      <div class="timeline-item">
+        <h4>Entrepreneurship</h4>
+        <p>Founded NutriNuts and Bayt-ul-Ilm Digital Academy — ventures rooted in quality and education</p>
+      </div>
+      <div class="timeline-item">
+        <h4>Panaversity</h4>
+        <p>Enrolled in Panaversity AI-Driven Development program to master modern AI engineering</p>
+      </div>
+      <div class="timeline-item">
+        <h4>AI Development</h4>
+        <p>Building practical AI-powered solutions that transform finance, education, and business workflows</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="container">
+    <h2 class="section-title">Get In Touch</h2>
+    <p class="section-sub">Open for Shariah advisory, AI collaborations, and meaningful conversations</p>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <div class="contact-item reveal">
+          <i class="fab fa-whatsapp"></i>
+          <div>
+            <strong>WhatsApp</strong>
+            <a href="https://wa.me/923223471137" target="_blank" rel="noopener noreferrer">0322-3471137</a>
+          </div>
+        </div>
+        <div class="contact-item reveal">
+          <i class="fas fa-envelope"></i>
+          <div>
+            <strong>Email</strong>
+            <a href="mailto:haris.hanif87@gmail.com">haris.hanif87@gmail.com</a>
+          </div>
+        </div>
+        <div class="contact-item reveal">
+          <i class="fab fa-linkedin-in"></i>
+          <div>
+            <strong>LinkedIn</strong>
+            <a href="https://www.linkedin.com/in/muhamamd-haris-bandukda-3bb39b76/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn</a>
+          </div>
+        </div>
+        <div class="contact-item reveal">
+          <i class="fas fa-map-marker-alt"></i>
+          <div>
+            <strong>Location</strong>
+            <span>Karachi, Pakistan</span>
+          </div>
+        </div>
+      </div>
+      <form id="contactForm" class="contact-form reveal">
+        <div class="form-group">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Your full name" required />
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="Your email address" required />
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Your message" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block"><i class="fas fa-paper-plane"></i> Send Message</button>
+        <div id="formFeedback" class="form-feedback"></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container footer-content">
+    <div class="footer-brand">
+      <h4>Muhammad Haris Bandukda</h4>
+      <p>Islamic Banking &amp; Finance &middot; AI Builder &middot; Educator &middot; Entrepreneur</p>
+    </div>
+    <div class="footer-social">
+      <a href="https://www.linkedin.com/in/muhamamd-haris-bandukda-3bb39b76/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+      <a href="https://wa.me/923223471137" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+      <a href="mailto:haris.hanif87@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; <span id="year"></span> Muhammad Haris Bandukda. All rights reserved.</p>
+  </div>
+</footer>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  // Year
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Mobile nav toggle
+  var toggle = document.getElementById('navToggle');
+  var menu = document.getElementById('navMenu');
+  if (toggle && menu) {
+    toggle.addEventListener('click', function() {
+      var expanded = this.getAttribute('aria-expanded') === 'true' ? false : true;
+      this.setAttribute('aria-expanded', expanded);
+      this.classList.toggle('active');
+      menu.classList.toggle('active');
+    });
+    // Close on link click
+    menu.querySelectorAll('.nav-link').forEach(function(link) {
+      link.addEventListener('click', function() {
+        toggle.classList.remove('active');
+        menu.classList.remove('active');
+        toggle.setAttribute('aria-expanded', 'false');
+      });
+    });
+  }
+
+  // Header scroll shadow
+  var header = document.getElementById('header');
+  if (header) {
+    window.addEventListener('scroll', function() {
+      if (window.scrollY > 50) {
+        header.classList.add('scrolled');
+      } else {
+        header.classList.remove('scrolled');
+      }
+    });
+  }
+
+  // Reveal animations with Intersection Observer
+  var reveals = document.querySelectorAll('.reveal');
+  if (reveals.length > 0 && 'IntersectionObserver' in window) {
+    var observer = new IntersectionObserver(function(entries) {
+      entries.forEach(function(entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1 });
+    reveals.forEach(function(el) { observer.observe(el); });
+  } else {
+    reveals.forEach(function(el) { el.classList.add('visible'); });
+  }
+
+  // Timeline items animation
+  var timelineItems = document.querySelectorAll('.timeline-item');
+  if (timelineItems.length > 0 && 'IntersectionObserver' in window) {
+    var tlObserver = new IntersectionObserver(function(entries) {
+      entries.forEach(function(entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          tlObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.15 });
+    timelineItems.forEach(function(el) { tlObserver.observe(el); });
+  } else {
+    timelineItems.forEach(function(el) { el.classList.add('visible'); });
+  }
+
+  // Contact form
+  var form = document.getElementById('contactForm');
+  var feedback = document.getElementById('formFeedback');
+  if (form) {
+    form.addEventListener('submit', function(e) {
+      e.preventDefault();
+      var name = form.querySelector('#name').value.trim();
+      var email = form.querySelector('#email').value.trim();
+      var message = form.querySelector('#message').value.trim();
+
+      if (!name || !email || !message) {
+        feedback.className = 'form-feedback error';
+        feedback.textContent = 'Please fill in all fields.';
+        return;
+      }
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+        feedback.className = 'form-feedback error';
+        feedback.textContent = 'Please enter a valid email address.';
+        return;
+      }
+
+      var mailto = 'mailto:haris.hanif87@gmail.com?subject=Portfolio Contact from ' + encodeURIComponent(name) + '&body=' + encodeURIComponent(message + '\n\nFrom: ' + name + '\nEmail: ' + email);
+      window.location.href = mailto;
+
+      feedback.className = 'form-feedback success';
+      feedback.textContent = 'Thank you, ' + name + '! Your message has been sent.';
+      form.reset();
+    });
+  }
+
+  // Download Resume placeholder
+  var resumeBtn = document.getElementById('downloadResume');
+  if (resumeBtn) {
+    resumeBtn.addEventListener('click', function(e) {
+      e.preventDefault();
+      alert('Resume download will be available soon. Please contact via email or WhatsApp for a copy.');
+    });
+  }
+
+  // Smooth scroll for anchor links
+  document.querySelectorAll('a[href^="#"]').forEach(function(anchor) {
+    anchor.addEventListener('click', function(e) {
+      var target = document.querySelector(this.getAttribute('href'));
+      if (target) {
+        e.preventDefault();
+        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    });
+  });
+});
+</script>
+
+</body>
+</html>
